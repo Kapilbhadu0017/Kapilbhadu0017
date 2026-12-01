@@ -1,51 +1,32 @@
-# Hi, I'm Kapil Choudhary 👋
+# Hi, I'm Kapil Bhadu 👋
 
-A Data Automation Engineer currently pursuing BCA and an Advanced AI/DS
-certification with IIT Indore (via Intellipaat).
+I build automations, data pipelines and small AI tools. BCA student from Rajasthan, also doing an Advanced AI/DS certification with IIT Indore (via Intellipaat). Open to freelance work.
 
-I build practical data solutions — automated scraping pipelines, SQL-driven
-reporting tools, end-to-end data pipelines, and deep learning models.
+## Projects
 
-## 🛠️ What I Work With
-- **Languages:** Python, SQL, Java, C++
-- **Data:** Pandas, NumPy, Matplotlib, Seaborn, SQLite
-- **Scraping:** Requests, BeautifulSoup
-- **ML/DL:** TensorFlow, Keras, Scikit-learn, CNNs, RNNs, Transfer Learning
-- **Tools:** Jupyter Notebook, Git, VS Code, Ubuntu Linux
+**[Live Object Detector](https://github.com/Kapilbhadu0017/live_object_detector)** · [live demo](https://live-object-detector-five.vercel.app)
+Object detection on your webcam, running fully in the browser. Uses MediaPipe and pre-trained EfficientDet models.
 
-## 🚀 Featured Projects
+**WhatsApp lead bot** (demo on a test number)
+n8n, WhatsApp Cloud API and an LLM. Answers questions, saves leads to Google Sheets and alerts the owner on Telegram.
 
-### 📚 Book Price Intelligence Scraper
-End-to-end web scraping pipeline that collects 1,000 books across 50
-categories with automatic pagination, cleans the data, loads into SQLite,
-and generates category-level price analysis reports with charts.
-→ Built with Requests, BeautifulSoup, Pandas, SQLite, Matplotlib
+**Zapier to n8n migration** (demo)
+One lead form built in Zapier, then rebuilt in self-hosted n8n.
 
-### 🛒 Retail BI Pipeline
-Automated retail business intelligence pipeline — cleans raw Superstore
-sales data, loads it into SQLite, and generates 5 SQL-driven business
-reports with visualizations covering revenue, profit margins, monthly
-trends, and discount impact analysis.
-→ Built with Pandas, SQLite, Matplotlib, Seaborn
+**[Retail BI Pipeline](https://github.com/Kapilbhadu0017/Retail_BI_Pipeline)**
+Cleans raw sales data, loads it into SQLite and creates 5 SQL reports with charts.
 
-### 📊 SQL Business Intelligence Automator
-SQL-driven reporting tool using relational JOIN queries across a normalized
-database to generate automated revenue reports and charts filtered by date.
-Cuts manual reporting time from hours to under 30 seconds.
-→ Built with SQLite, Pandas, Matplotlib
+**[SQL Report Automator](https://github.com/Kapilbhadu0017/SQL-Business-Intelligence-Automator)**
+Joins related tables, filters by date and generates revenue reports.
 
-### 🧹 Automated Sales Data Janitor
-Automated Python pipeline that transforms broken, multi-format regional
-CSV exports into clean, analysis-ready data in under 1 second.
-→ Handles encoding issues, European number formats, SQL-compatible headers
+**[Sales Data Cleaner](https://github.com/Kapilbhadu0017/Sales-Data-Automated-Cleaner)**
+Fixes broken CSV exports: encoding, European decimals and bad headers.
 
-### 🧠 Deep Learning Portfolio
-CNN from scratch, Transfer Learning (VGG16), RNN for sentiment analysis,
-ANN for Fashion MNIST — built as part of IIT Indore certification.
+**[Deep Learning](https://github.com/Kapilbhadu0017/Deep-Learning-Projects)** (coursework)
+CNN, VGG16 transfer learning, RNN, LSTM and encoder-decoder notebooks.
 
-## 📫 Connect
-- Email: kapilbhadu001@gmail.com
-- LinkedIn: www.linkedin.com/in/kapil-bhadu
+## Tools
+Python · SQL · pandas · TensorFlow/Keras · n8n · REST APIs · webhooks · Docker · Google Sheets · Git
 
----
-*"From a small village in Nagaur to building ML models — one commit at a time."*
+## Contact
+[kapilbhadu.me](https://kapilbhadu.me) · kapil@kapilbhadu.me · [LinkedIn](https://www.linkedin.com/in/kapil-bhadu)
